@@ -20,6 +20,11 @@
     <input type="text" id="email"><br>
     <span id="emailError" class="error"></span><br><br>
 
+   MobileNo: <br>
+    <input type="text" id=" MobileNo"><br>
+    <span id=" MobileNo" class="error"></span><br><br>
+
+
     Password: <br>
     <input type="password" id="password"><br>
     <span id="passwordError" class="error"></span><br><br>
@@ -48,6 +53,15 @@
         valid = false;
       } else {
         document.getElementById("emailError").innerHTML = "";
+
+      }
+
+      // Mobile No validation
+      if (MobieNo == "") {
+        document.getElementById("MobileNoError").innerHTML = "MobileNo";
+        valid = false;
+      } else {
+        document.getElementById("MobileNo").innerHTML = "";
       }
 
       // Password validation
